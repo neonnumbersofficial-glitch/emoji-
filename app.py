@@ -11,7 +11,7 @@ from datetime import datetime
 # ============================================================
 # Bot Credentials
 # ============================================================
-TOKEN = "8646913276:AAGSh0-W30P4lTSCl3p2ykDRvzpR2Wg3QB8"
+TOKEN = "8646913276:AAGxJOjubUkcqJ4W3Z1L3J6bMn12HOYNxyo"
 ADMIN_IDS = [8379062893, 6448344664]
 bot = telebot.TeleBot(TOKEN, parse_mode=None)
 
